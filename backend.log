@@ -1,0 +1,627 @@
+[dotenv@17.2.3] injecting env (21) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+🔧 Using PostgreSQL database
+New client connected to PostgreSQL
+Database connected successfully at: 2025-11-10T18:55:45.248Z
+✅ PostgreSQL database connection successful
+Server running on port 3001
+Environment: development
+Database: PostgreSQL
+ValidationError: The Express 'trust proxy' setting is true, which allows anyone to trivially bypass IP-based rate limiting. See https://express-rate-limit.github.io/ERR_ERL_PERMISSIVE_TRUST_PROXY/ for more information.
+    at Object.trustProxy (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:348:13)
+    at wrappedValidations.<computed> [as trustProxy] (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:680:22)
+    at Object.keyGenerator (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:782:20)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:844:32
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5 {
+  code: 'ERR_ERL_PERMISSIVE_TRUST_PROXY',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_PERMISSIVE_TRUST_PROXY/'
+}
+2025-11-10T18:56:19.380Z - POST /api/telegram/webhook
+ValidationError: The Express 'trust proxy' setting is true, which allows anyone to trivially bypass IP-based rate limiting. See https://express-rate-limit.github.io/ERR_ERL_PERMISSIVE_TRUST_PROXY/ for more information.
+    at Object.trustProxy (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:348:13)
+    at wrappedValidations.<computed> [as trustProxy] (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:680:22)
+    at Object.keyGenerator (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:782:20)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:844:32
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5 {
+  code: 'ERR_ERL_PERMISSIVE_TRUST_PROXY',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_PERMISSIVE_TRUST_PROXY/'
+}
+2025-11-10T19:02:18.954Z - POST /api/telegram/webhook
+📨 Processing message from user 987654321 with hashtags: #спорт, #здоровье
+New client connected to PostgreSQL
+User 9 already submitted for challenge 4
+User 9 already submitted for challenge 5
+✅ Webhook processed successfully: {
+  status: 'processed',
+  user_id: 9,
+  hashtags_processed: 2,
+  submissions_created: 0,
+  total_points_awarded: 0,
+  submissions: []
+}
+2025-11-10T19:03:41.445Z - GET /api/users
+ValidationError: The Express 'trust proxy' setting is true, which allows anyone to trivially bypass IP-based rate limiting. See https://express-rate-limit.github.io/ERR_ERL_PERMISSIVE_TRUST_PROXY/ for more information.
+    at Object.trustProxy (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:348:13)
+    at wrappedValidations.<computed> [as trustProxy] (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:680:22)
+    at Object.keyGenerator (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:782:20)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:844:32
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5 {
+  code: 'ERR_ERL_PERMISSIVE_TRUST_PROXY',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_PERMISSIVE_TRUST_PROXY/'
+}
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+✅ Role check: User dev_user authenticated (stateless system)
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT id, telegram_id, username, first_name, last_name, points, \n' +
+    '              is_blocked, joined_a...',
+  duration: '36ms',
+  rows: 3
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM users',
+  duration: '2ms',
+  rows: 1
+}
+2025-11-10T19:05:14.527Z - GET /api/users
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+✅ Role check: User dev_user authenticated (stateless system)
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT id, telegram_id, username, first_name, last_name, points, \n' +
+    '              is_blocked, joined_a...',
+  duration: '16ms',
+  rows: 3
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM users',
+  duration: '1ms',
+  rows: 1
+}
+2025-11-10T19:09:40.712Z - GET /api/users
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+✅ Role check: User dev_user authenticated (stateless system)
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT id, telegram_id, username, first_name, last_name, points, \n' +
+    '              is_blocked, joined_a...',
+  duration: '16ms',
+  rows: 3
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM users',
+  duration: '1ms',
+  rows: 1
+}
+2025-11-10T19:12:34.632Z - GET /api/users
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+✅ Role check: User dev_user authenticated (stateless system)
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT id, telegram_id, username, first_name, last_name, points, \n' +
+    '              is_blocked, joined_a...',
+  duration: '20ms',
+  rows: 3
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM users',
+  duration: '1ms',
+  rows: 1
+}
+2025-11-10T19:12:46.934Z - GET /api/users
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+✅ Role check: User dev_user authenticated (stateless system)
+Query executed: {
+  text: 'SELECT id, telegram_id, username, first_name, last_name, points, \n' +
+    '              is_blocked, joined_a...',
+  duration: '1ms',
+  rows: 3
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM users',
+  duration: '0ms',
+  rows: 1
+}
+2025-11-10T19:17:08.229Z - GET /api/stats
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_blocked = false) as active FROM users',
+  duration: '34ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM submissions',
+  duration: '32ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COALESCE(SUM(points), 0) as total FROM users',
+  duration: '33ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM challenges',
+  duration: '40ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(DISTINCT user_id) as count \n' +
+    '             FROM submissions \n' +
+    '             WHERE submitted...',
+  duration: '36ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM banned_words',
+  duration: '38ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as count, COALESCE(SUM(points_awarded), 0) as points \n' +
+    '             FROM submissions ...',
+  duration: '39ms',
+  rows: 1
+}
+2025-11-10T19:19:00.635Z - GET /api/stats
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_blocked = false) as active FROM users',
+  duration: '27ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM submissions',
+  duration: '27ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as count, COALESCE(SUM(points_awarded), 0) as points \n' +
+    '             FROM submissions ...',
+  duration: '30ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM banned_words',
+  duration: '31ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COALESCE(SUM(points), 0) as total FROM users',
+  duration: '32ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM challenges',
+  duration: '33ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(DISTINCT user_id) as count \n' +
+    '             FROM submissions \n' +
+    '             WHERE submitted...',
+  duration: '34ms',
+  rows: 1
+}
+2025-11-10T19:20:00.095Z - GET /api/stats
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(DISTINCT user_id) as count \n' +
+    '             FROM submissions \n' +
+    '             WHERE submitted...',
+  duration: '34ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_blocked = false) as active FROM users',
+  duration: '36ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COALESCE(SUM(points), 0) as total FROM users',
+  duration: '36ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM banned_words',
+  duration: '36ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM challenges',
+  duration: '39ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM submissions',
+  duration: '39ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as count, COALESCE(SUM(points_awarded), 0) as points \n' +
+    '             FROM submissions ...',
+  duration: '39ms',
+  rows: 1
+}
+2025-11-10T19:21:18.788Z - GET /api/challenges
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT id, title, description, hashtag, points, date, is_active, created_at\n' +
+    '       FROM challenges \n' +
+    '...',
+  duration: '13ms',
+  rows: 5
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM challenges',
+  duration: '1ms',
+  rows: 1
+}
+2025-11-10T19:22:53.422Z - GET /api/stats
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM challenges',
+  duration: '38ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as count, COALESCE(SUM(points_awarded), 0) as points \n' +
+    '             FROM submissions ...',
+  duration: '36ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM submissions',
+  duration: '38ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(DISTINCT user_id) as count \n' +
+    '             FROM submissions \n' +
+    '             WHERE submitted...',
+  duration: '40ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM banned_words',
+  duration: '41ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COALESCE(SUM(points), 0) as total FROM users',
+  duration: '42ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_blocked = false) as active FROM users',
+  duration: '45ms',
+  rows: 1
+}
+2025-11-10T19:23:57.385Z - GET /api/stats
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COALESCE(SUM(points), 0) as total FROM users',
+  duration: '43ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM submissions',
+  duration: '46ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as count, COALESCE(SUM(points_awarded), 0) as points \n' +
+    '             FROM submissions ...',
+  duration: '47ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(DISTINCT user_id) as count \n' +
+    '             FROM submissions \n' +
+    '             WHERE submitted...',
+  duration: '49ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM banned_words',
+  duration: '49ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_blocked = false) as active FROM users',
+  duration: '51ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM challenges',
+  duration: '51ms',
+  rows: 1
+}
+2025-11-10T19:35:55.938Z - GET /api/stats
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM challenges',
+  duration: '33ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_blocked = false) as active FROM users',
+  duration: '40ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM submissions',
+  duration: '39ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COALESCE(SUM(points), 0) as total FROM users',
+  duration: '41ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as count, COALESCE(SUM(points_awarded), 0) as points \n' +
+    '             FROM submissions ...',
+  duration: '43ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(DISTINCT user_id) as count \n' +
+    '             FROM submissions \n' +
+    '             WHERE submitted...',
+  duration: '44ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM banned_words',
+  duration: '45ms',
+  rows: 1
+}
+2025-11-10T19:38:40.597Z - GET /api/stats
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_blocked = false) as active FROM users',
+  duration: '21ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM challenges',
+  duration: '23ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as count, COALESCE(SUM(points_awarded), 0) as points \n' +
+    '             FROM submissions ...',
+  duration: '27ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COALESCE(SUM(points), 0) as total FROM users',
+  duration: '28ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM submissions',
+  duration: '29ms',
+  rows: 1
+}
+New client connected to PostgreSQL
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT COUNT(*) as total, COUNT(*) FILTER (WHERE is_active = true) as active FROM banned_words',
+  duration: '31ms',
+  rows: 1
+}
+Query executed: {
+  text: 'SELECT COUNT(DISTINCT user_id) as count \n' +
+    '             FROM submissions \n' +
+    '             WHERE submitted...',
+  duration: '31ms',
+  rows: 1
+}
+2025-11-10T20:58:20.070Z - GET /.git/config
+2025-11-10T21:00:01.066Z - POST /api/auth/refresh
+ValidationError: The Express 'trust proxy' setting is true, which allows anyone to trivially bypass IP-based rate limiting. See https://express-rate-limit.github.io/ERR_ERL_PERMISSIVE_TRUST_PROXY/ for more information.
+    at Object.trustProxy (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:348:13)
+    at wrappedValidations.<computed> [as trustProxy] (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:680:22)
+    at Object.keyGenerator (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:782:20)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:844:32
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5 {
+  code: 'ERR_ERL_PERMISSIVE_TRUST_PROXY',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_PERMISSIVE_TRUST_PROXY/'
+}
+ValidationError: The Express 'trust proxy' setting is true, which allows anyone to trivially bypass IP-based rate limiting. See https://express-rate-limit.github.io/ERR_ERL_PERMISSIVE_TRUST_PROXY/ for more information.
+    at Object.trustProxy (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:348:13)
+    at wrappedValidations.<computed> [as trustProxy] (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:680:22)
+    at Object.keyGenerator (/home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:782:20)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:844:32
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5 {
+  code: 'ERR_ERL_PERMISSIVE_TRUST_PROXY',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_PERMISSIVE_TRUST_PROXY/'
+}
+Token refresh failed: Error: Invalid refresh token
+    at JWTManager.verifyRefreshToken (/home/dev/ChallengeArsenBot/server/utils/jwt.js:88:15)
+    at JWTManager.refreshTokens (/home/dev/ChallengeArsenBot/server/utils/jwt.js:99:28)
+    at /home/dev/ChallengeArsenBot/server/routes/auth.js:494:40
+    at Layer.handleRequest (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/route.js:157:13)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+Ошибка обновления токенов: Error: Failed to refresh tokens
+    at JWTManager.refreshTokens (/home/dev/ChallengeArsenBot/server/utils/jwt.js:149:13)
+    at /home/dev/ChallengeArsenBot/server/routes/auth.js:494:40
+    at Layer.handleRequest (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/route.js:157:13)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+🔒 SECURITY EVENT [2025-11-10T21:00:01.075Z]: token_refresh_error {
+  ip: '195.218.174.150',
+  user_agent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)',
+  details: { error: 'Failed to refresh tokens' }
+}
+New client connected to PostgreSQL
+Query executed: {
+  text: '\n' +
+    '        INSERT INTO security_events (event_type, ip_address, user_agent, details, created_at)\n' +
+    '     ...',
+  duration: '14ms',
+  rows: 1
+}
+2025-11-10T21:00:01.140Z - POST /api/auth/refresh
+Token refresh failed: Error: Invalid refresh token
+    at JWTManager.verifyRefreshToken (/home/dev/ChallengeArsenBot/server/utils/jwt.js:88:15)
+    at JWTManager.refreshTokens (/home/dev/ChallengeArsenBot/server/utils/jwt.js:99:28)
+    at /home/dev/ChallengeArsenBot/server/routes/auth.js:494:40
+    at Layer.handleRequest (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/route.js:157:13)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+Ошибка обновления токенов: Error: Failed to refresh tokens
+    at JWTManager.refreshTokens (/home/dev/ChallengeArsenBot/server/utils/jwt.js:149:13)
+    at /home/dev/ChallengeArsenBot/server/routes/auth.js:494:40
+    at Layer.handleRequest (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/route.js:157:13)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+🔒 SECURITY EVENT [2025-11-10T21:00:01.143Z]: token_refresh_error {
+  ip: '195.218.174.150',
+  user_agent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)',
+  details: { error: 'Failed to refresh tokens' }
+}
+Query executed: {
+  text: '\n' +
+    '        INSERT INTO security_events (event_type, ip_address, user_agent, details, created_at)\n' +
+    '     ...',
+  duration: '3ms',
+  rows: 1
+}
+2025-11-10T21:00:01.159Z - POST /api/auth/refresh
+Token refresh failed: Error: Invalid refresh token
+    at JWTManager.verifyRefreshToken (/home/dev/ChallengeArsenBot/server/utils/jwt.js:88:15)
+    at JWTManager.refreshTokens (/home/dev/ChallengeArsenBot/server/utils/jwt.js:99:28)
+    at /home/dev/ChallengeArsenBot/server/routes/auth.js:494:40
+    at Layer.handleRequest (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/route.js:157:13)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+Ошибка обновления токенов: Error: Failed to refresh tokens
+    at JWTManager.refreshTokens (/home/dev/ChallengeArsenBot/server/utils/jwt.js:149:13)
+    at /home/dev/ChallengeArsenBot/server/routes/auth.js:494:40
+    at Layer.handleRequest (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/dev/ChallengeArsenBot/server/node_modules/router/lib/route.js:157:13)
+    at /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/dev/ChallengeArsenBot/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+🔒 SECURITY EVENT [2025-11-10T21:00:01.163Z]: token_refresh_error {
+  ip: '195.218.174.150',
+  user_agent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)',
+  details: { error: 'Failed to refresh tokens' }
+}
+Query executed: {
+  text: '\n' +
+    '        INSERT INTO security_events (event_type, ip_address, user_agent, details, created_at)\n' +
+    '     ...',
+  duration: '2ms',
+  rows: 1
+}
+2025-11-11T03:49:00.135Z - GET /api/users
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+✅ Role check: User dev_user authenticated (stateless system)
+New client connected to PostgreSQL
+Query executed: {
+  text: 'SELECT id, telegram_id, username, first_name, last_name, points, \n' +
+    '              is_blocked, joined_a...',
+  duration: '20ms',
+  rows: 3
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM users',
+  duration: '3ms',
+  rows: 1
+}
+2025-11-11T03:49:26.765Z - GET /api/users
+🔧 DEV: Bypassing authentication for development
+🔧 DEV: Skipping auth middleware - user already set by dev bypass
+✅ Role check: User dev_user authenticated (stateless system)
+Query executed: {
+  text: 'SELECT id, telegram_id, username, first_name, last_name, points, \n' +
+    '              is_blocked, joined_a...',
+  duration: '2ms',
+  rows: 3
+}
+Query executed: {
+  text: 'SELECT COUNT(*) as total FROM users',
+  duration: '1ms',
+  rows: 1
+}
+SIGTERM received, shutting down gracefully

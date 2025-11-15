@@ -1,0 +1,24 @@
+[Unit]
+Description=ChallengeArsenBot API Service
+Documentation=https://pm2.keymetrics.io/
+After=network.target postgresql.service
+
+[Service]
+Type=forking
+User=YOUR_USER
+Group=YOUR_USER
+LimitNOFILE=infinity
+LimitNPROC=infinity
+LimitCORE=infinity
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/YOUR_USER/.local/bin
+Environment=PM2_HOME=/home/YOUR_USER/.pm2
+PIDFile=/home/YOUR_USER/.pm2/pm2.pid
+Restart=on-failure
+RestartSec=10
+
+ExecStart=/usr/local/bin/pm2 resurrect
+ExecReload=/usr/local/bin/pm2 reload all
+ExecStop=/usr/local/bin/pm2 kill
+
+[Install]
+WantedBy=multi-user.target
