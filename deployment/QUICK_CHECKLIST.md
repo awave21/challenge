@@ -36,7 +36,12 @@
 
 ## Веб-сервер
 
+**Автоматическая настройка (рекомендуется):**
+- [ ] Запустить: `sudo ./deployment/configure-domain.sh your-domain.com username`
+
+**Или ручная настройка:**
 - [ ] Настроить Nginx: `sudo cp deployment/nginx-template.conf /etc/nginx/sites-available/domain.com`
+- [ ] Заменить домен: `sudo sed -i 's/YOUR_DOMAIN_HERE/your-domain.com/g' /etc/nginx/sites-available/domain.com`
 - [ ] Активировать сайт: `sudo ln -s /etc/nginx/sites-available/domain.com /etc/nginx/sites-enabled/`
 - [ ] Проверить конфигурацию: `sudo nginx -t`
 - [ ] Перезагрузить Nginx: `sudo systemctl reload nginx`
